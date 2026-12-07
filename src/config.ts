@@ -10,11 +10,9 @@ export const config = {
   appName: "index",
 
   // APK를 올리는 GitHub 저장소(Releases). 사이트를 호스팅하는 저장소(photosearch-site)와 다릅니다.
-  // releaseTag는 브랜치 이름과 같아야 합니다. (release/v1.0.0 → v1.0.0)
+  // 다운로드 버튼은 이 저장소의 "최신 릴리스"에 올라간 .apk 파일로 연결됩니다.
   repoOwner: "okkk2010",
   repoName: "index-release",
-  releaseTag: "v1.0.0",
-  apkFileName: "index-v1.0.0.apk",
 
   // 소개 영상. type: "youtube" | "file" | "none"
   // youtube: src에 영상 주소(watch, youtu.be, shorts 모두 가능)
@@ -24,11 +22,9 @@ export const config = {
 };
 
 const repoUrl = `https://github.com/${config.repoOwner}/${config.repoName}`;
-const tag = encodeURIComponent(config.releaseTag);
 
 export const links = {
-  // GitHub가 이 주소를 실제 APK 파일로 연결해 바로 내려받게 합니다.
-  apk: `${repoUrl}/releases/download/${tag}/${encodeURIComponent(config.apkFileName)}`,
-  release: `${repoUrl}/releases/tag/${tag}`,
-  releaseApi: `https://api.github.com/repos/${config.repoOwner}/${config.repoName}/releases/tags/${tag}`,
+  releases: `${repoUrl}/releases`,
+  latestRelease: `${repoUrl}/releases/latest`,
+  latestReleaseApi: `https://api.github.com/repos/${config.repoOwner}/${config.repoName}/releases/latest`,
 };
