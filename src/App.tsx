@@ -73,7 +73,7 @@ export default function App() {
               <div className="demo">
                 <TextSearchDemo />
                 <div className="demo-text">
-                  <h3><Search size={20} /> 말로 검색</h3>
+                  <h3><Search size={20} /> 단어로 검색</h3>
                   <p>사진 내용, 인물 이름, 날짜, 지역을 섞어서 입력해도 됩니다.</p>
                 </div>
               </div>

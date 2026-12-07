@@ -348,7 +348,7 @@ p { margin: 0; }
   .btn { transition: none; }
 }
 
-/* 말로 검색: 단어가 하나씩 들어옵니다. */
+/* 단어로 검색: 단어가 하나씩 들어옵니다. */
 .demo-word { animation: wordIn 0.22s ease-out both; }
 .demo-word + .demo-word { margin-left: 0.32em; }
 @keyframes wordIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
