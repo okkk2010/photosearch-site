@@ -20,7 +20,7 @@
 ## 새 버전 배포 순서
 
 1. **APK를 GitHub 릴리스에 올립니다.**
-   - 이 저장소(`okkk2010/photosearch-site`)의 Releases → *Draft a new release*.
+   - APK 배포 저장소 [okkk2010/index-release](https://github.com/okkk2010/index-release)의 Releases → *Draft a new release*.
    - 태그: `v1.0.0` (새 태그로 만듭니다)
    - 파일 이름: `index-v1.0.0.apk` (`src/config.ts`의 `apkFileName`과 똑같이)
    - *Publish release*.
@@ -50,7 +50,8 @@ https://github.com/<owner>/<repo>/releases/download/<releaseTag>/<apkFileName>
   - 있으면: 파일 크기와 올린 날짜를 버튼 아래에 보여 줍니다.
   - 없으면: 버튼을 끄고 "APK 준비 중"으로 바꿉니다.
   - 확인에 실패하면(API 사용 한도 등): 버튼은 그대로 두고 릴리스 페이지 링크를 보여 줍니다.
-- **APK는 공개 저장소의 릴리스에 올려야 합니다.** 비공개 저장소의 릴리스 파일은 로그인하지 않은 사람이 받을 수 없습니다. 앱 저장소(`JJMM9945/ondevice-ai-photo-search-project`)는 비공개이므로 이 저장소에 올립니다.
+- **APK는 공개 저장소의 릴리스에 올려야 합니다.** 비공개 저장소의 릴리스 파일은 로그인하지 않은 사람이 받을 수 없습니다. 앱 저장소(`JJMM9945/ondevice-ai-photo-search-project`)는 비공개이므로 공개 저장소인 `okkk2010/index-release`에 올립니다.
+- 저장소 역할: 사이트 코드와 Pages 호스팅은 `okkk2010/photosearch-site`, APK 파일은 `okkk2010/index-release`의 Releases.
 - 릴리스 파일 하나는 2GB까지 올릴 수 있습니다.
 
 ## 처음 한 번만: GitHub Pages 설정

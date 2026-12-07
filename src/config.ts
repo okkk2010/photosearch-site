@@ -9,10 +9,10 @@ export type VideoConfig =
 export const config = {
   appName: "index",
 
-  // APK를 올린 GitHub 저장소와 릴리스.
+  // APK를 올리는 GitHub 저장소(Releases). 사이트를 호스팅하는 저장소(photosearch-site)와 다릅니다.
   // releaseTag는 브랜치 이름과 같아야 합니다. (release/v1.0.0 → v1.0.0)
   repoOwner: "okkk2010",
-  repoName: "photosearch-site",
+  repoName: "index-release",
   releaseTag: "v1.0.0",
   apkFileName: "index-v1.0.0.apk",
 
