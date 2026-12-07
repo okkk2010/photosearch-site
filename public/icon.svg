@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="18 18 72 72" role="img">
+  <title>인덱스 앱 아이콘</title>
+  <desc>남색 바탕 위에 흰색 사진 카드 두 장과 파란 북마크가 겹쳐 있다.</desc>
+  <defs>
+    <linearGradient id="navy" gradientUnits="userSpaceOnUse" x1="28" y1="18" x2="80" y2="90">
+      <stop stop-color="#0A1632"/>
+      <stop offset="1" stop-color="#0B1B36"/>
+    </linearGradient>
+  </defs>
+  <rect x="18" y="18" width="72" height="72" rx="18" fill="url(#navy)"/>
+  <g transform="translate(13.2 6.3) scale(0.6)">
+    <path d="M41,103.5 L28.5,61 Q26.8,55.1 32.8,53.5 L77.6,42 Q83.2,40.6 84.8,46.2 L88.3,57.4" fill="none" stroke="#F5F9FD" stroke-linecap="round" stroke-width="7.5"/>
+    <path d="M50,57.5 H102.5 Q111.2,57.5 111.2,66.4 V112 Q111.2,121 102.5,121 H50 Q41,121 41,112 V66.4 Q41,57.5 50,57.5 Z M67.3,78.5 A7.3,7.3 0,1 1,52.7 78.5 A7.3,7.3 0,1 1,67.3 78.5 Z M48.8,106.8 L58.7,95.9 Q60.4,94.1 62.2,95.8 L69.4,102.5 L82.2,87 Q84.3,84.4 86.5,87 L104.1,107 Q106,110.1 102.8,112.2 H50.7 Q46.4,112.2 48.8,106.8 Z" fill="#F5F9FD" fill-rule="evenodd"/>
+    <path d="M87.8,53.2 H99.8 Q102.5,53.2 102.5,56 V81.8 L93.8,74.1 L85.2,81.8 V56 Q85.2,53.2 87.8,53.2 Z" fill="#8EADF4"/>
+  </g>
+</svg>
