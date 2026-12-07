@@ -1,5 +1,5 @@
 import { CloudOff, Cpu, Images, Lock, MapPin, Moon, ScanFace, Search, Smartphone, Wifi } from "lucide-react";
-import { config } from "./config";
+import { config, links } from "./config";
 import { useRelease } from "./useRelease";
 import { DownloadButton, ReleaseMeta } from "./components/DownloadButton";
 import { GroupingDemo } from "./components/GroupingDemo";
@@ -201,7 +201,7 @@ export default function App() {
       <footer className="footer">
         <div className="container footer-inner">
           <span>© {new Date().getFullYear()} {config.appName}</span>
-          <a href={`https://github.com/${config.repoOwner}/${config.repoName}/releases`}>전체 릴리스</a>
+          <a href={links.releases}>전체 릴리스</a>
         </div>
       </footer>
     </>

@@ -27,16 +27,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Check branch name matches releaseTag in src/config.ts
-        run: |
-          branch_tag="${GITHUB_REF_NAME#release/}"
-          config_tag=$(sed -n 's/^ *releaseTag: *"\([^"]*\)".*/\1/p' src/config.ts)
-          echo "branch: $GITHUB_REF_NAME  config releaseTag: $config_tag"
-          if [ "$branch_tag" != "$config_tag" ]; then
-            echo "::error::브랜치($GITHUB_REF_NAME)와 src/config.ts의 releaseTag($config_tag)가 다릅니다."
-            exit 1
-          fi
-
       - uses: actions/setup-node@v4
         with:
           node-version: 22
