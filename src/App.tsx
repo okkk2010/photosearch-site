@@ -38,7 +38,7 @@ export default function App() {
               <h1>
                 사진이 알아서 정리되고,
                 <br />
-                말로 찾아집니다
+                단어로 찾아집니다
               </h1>
               <p className="hero-lede">
                 갤러리에 섞여 있는 사진을 사람별로 묶고, "2026 여름 바다"처럼 기억나는 단어 몇 개로 찾게 해 줍니다.
@@ -190,7 +190,7 @@ export default function App() {
             <div className="final-cta">
               <img src={`${import.meta.env.BASE_URL}icon.svg`} alt="" width={72} height={72} />
               <h2>{config.appName}</h2>
-              <p>휴대폰 안에서 말로 찾는 사진</p>
+              <p>휴대폰 안에서 단어로 찾는 사진</p>
               <DownloadButton release={release} tone="light" />
               <ReleaseMeta release={release} />
             </div>
